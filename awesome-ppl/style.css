@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: system-ui, 'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+.container {
+    max-width: 800px;
+    background-color: #fff;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+h1 {
+    color:	#2563EB;
+}
+h1 span {
+    color: 	#6B7280;
+}
+a {
+    color: #2563EB;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+#add-form {
+    display: flex;
+    gap: 8px;
+}
+input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button {
+    padding: 8px 16px;
+    background-color: #2563EB;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #1E40AF;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+.user-entry {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+.user-entry img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+/* .user-details {
+    flex: 1;
+    min-width: 0;
+} */
+.user-details a, .name {
+    overflow-wrap: anywhere;
+}
+.user-details > a {
+    font-weight: 600;
+}
+.created-at {
+    display: block;
+    margin-top: 4px;
+    color: #6B7280;
+    font-size: 0.9em;
+}
+li .btns {
+    display: flex;
+    gap: 8px;
+}
+li button.edit {
+    background-color: #177547;
+}
+li button.edit:hover {
+    background-color: #0e4c2f;
+}
+li button.delete {
+    background-color: #B91C1C;
+}
+li button.delete:hover {
+    background-color: #7F1D1D;
+}
+dialog {
+    border: none;
+    border-radius: 8px;
+    padding: 30px;
+    min-width: 480px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+#edit-form input {
+    width: 100%;
+}
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 20px;
+}
+.results {
+    margin-top: 20px;
+}
+.results li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.results img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.results .profile-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+.results .profile-info a {
+    font-weight: 600;
+}
+.results .profile-info p {
+    margin: 4px 0 0;
+    color: #6B7280;
+    overflow-wrap: anywhere;
+}
+.results button:disabled {
+    background-color: #ccccccdf;
+    cursor: default;
+}
+.status {
+    color: #6B7280;
+}
+.status.error {
+    color: #B91C1C;
+}

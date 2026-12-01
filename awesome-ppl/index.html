@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Awesome People</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="container">
+      <h1>Awesome People <span>(Add your favourite people here)</span></h1>
+      <a href="search.html">Find people on GitHub</a>
+      <form id="add-form">
+        <input
+          id="name"
+          type="text"
+          placeholder="Enter name"
+          maxlength="50"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+        <ul id="user-list"></ul>
+      </form>
+    </main>
+    <dialog id="edit-dialog">
+        <form id="edit-form" method="dialog">
+            <h2>Edit User</h2>
+            <input id="edit-name" type="text" maxlength="50" required>
+            <div class="actions">
+                <button type="button" id="cancel-edit">Cancel</button>
+                <button type="submit" value="save">Save</button>
+            </div>
+        </form>
+    </dialog>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>

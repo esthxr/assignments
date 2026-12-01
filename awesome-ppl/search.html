@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Find People - Awesome People</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Find People <span>on GitHub</span></h1>
+      <a href="index.html">Back to Awesome People</a>
+      <form id="search-form">
+        <input
+          id="query"
+          type="search"
+          placeholder="Search GitHub Users"
+          maxlength="50"
+          required
+        />
+        <button id="search-button" type="submit">Search</button>
+      </form>
+      <p id="search-status" class="status" role="status" aria-live="polite"></p>
+      <ul id="search-results" class="results"></ul>
+    </main>
+    <script type="module" src="search.js"></script>
+  </body>
+</html>
