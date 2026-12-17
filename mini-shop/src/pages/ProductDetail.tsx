@@ -1,5 +1,5 @@
 function ProductDetail() {
-    return <div>Product Details</div>
+  return <div>Product Details</div>;
 }
 
 export default ProductDetail;
